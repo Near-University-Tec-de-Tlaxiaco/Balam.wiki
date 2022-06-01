@@ -1,0 +1,21 @@
+# INSTITUTO TECNOLOGICO DE TLAXIACO
+
+>>> ## FUNDAMENTOS DE INGENIERIA DEL SOFTWARE
+
+>>> ## Metodología para la Elicitación de Requisitos del proyecto: BALAM
+
+>>> DOCENTE: JOSE ALFREDO ROMAN CRUZ
+
+>>> ESTUDIANTES: 
+>>> * EDWIN A. HERAS CUEVAS
+>>> *  IMANOL GARCÍA ZUÑIGA 
+>>> *  ISRAEL NICOLÁS PÉREZ 
+>>> *  UZIAS V. LÓPEZ GARCÍA
+
+>>> CARRERA: INGENERIA EN SISTEMAS COMPUTACIONALES
+
+>>> SEMESTRE: QUINTO GRUPO: 5US
+
+>>> AGOSTO 2021 - ENERO 2022
+
+>>> Heroica Ciudad de Tlaxiaco, Oaxaca, a 01 de junio de 2022.
