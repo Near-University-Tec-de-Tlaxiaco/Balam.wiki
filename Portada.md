@@ -1,8 +1,11 @@
+![2](https://user-images.githubusercontent.com/80060944/147791532-d4cf054a-736b-409b-babc-0b87ca1277e3.png)
+
+
 # INSTITUTO TECNOLOGICO DE TLAXIACO
 
 >>> ## FUNDAMENTOS DE INGENIERIA DEL SOFTWARE
 
->>> ## Metodología para la Elicitación de Requisitos del proyecto: BALAM
+>>> ## DOCUMENTACIÓN FINAL
 
 >>> DOCENTE: JOSE ALFREDO ROMAN CRUZ
 
@@ -16,6 +19,6 @@
 
 >>> SEMESTRE: QUINTO GRUPO: 6US
 
->>> ENERO - JUNIO 2022
+>>> AGOSTO 2021 - ENERO 2022
 
 >>> Heroica Ciudad de Tlaxiaco, Oaxaca, a 01 de junio de 2022.
