@@ -1,3 +1,3 @@
-Tabla 1
+TABLA 1:Integrantes del equipo
 
-Tabla 2
+TABLA 2:Matriz de rasteabilidad
