@@ -20,7 +20,7 @@
 
 ***
 
-* ## Diagrama de Clases
+* ## [Diagrama de Clases](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Diagrama-de-clase)
 * ## [Metodología de Desarrollo](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Metodolog%C3%ADa-de-desarrollo) 
 * ## [Diseño de mockup](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Dise%C3%B1o-de-mockup)
 * ## [Codificación de contrato](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Codificaci%C3%B3n-de-contrato)
