@@ -5,7 +5,7 @@
 * ## [Lista de Tablas](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Lista-de-Tablas)
 * ## [Introduccion](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Introducci%C3%B3n)
 * ## [Participantes en el proyecto](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Participantes-en-el-Proyecto)
-* ## Descripción del sistema actual
+* ## ![https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Descripci%C3%B3n-del-sistema](Descripción del sistema actual)
 * ## [Objetivo del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Objetivos-del-sistema)
 * ## [Catalogo de requisitos del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
  > * ##  [Requisitos de almacenamiento de información](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
