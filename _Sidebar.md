@@ -5,7 +5,7 @@
 * ## [Portada](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Portada)
 * ## [Lista de Cambios](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Lista-de-cambios)
 * ## [Índice](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/%C3%8Dndice)
-* ## Lista de figuras 
+* ## [Lista de figuras](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Lista-de-Figuras) 
 * ## [Lista de Tablas](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Lista-de-Tablas)
 * ## [Introduccion](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Introducci%C3%B3n)
 * ## [Participantes en el proyecto](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Participantes-en-el-Proyecto)
