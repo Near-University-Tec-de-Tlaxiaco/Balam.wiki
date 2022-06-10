@@ -1,0 +1,1 @@
+El proyecto de la dapp fue creado para mejorar la economia en el estado de Oaxaca a base de mejorar el turismo y dar a conocer su belleza al mundo, con el contrato inteligente y tecnología NEAR se podrá hacer posible
