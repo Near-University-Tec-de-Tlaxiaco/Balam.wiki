@@ -13,7 +13,7 @@
  > > * ##  [Diagrama de casos de uso](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Diagramas-de-casos-de-uso)
  > > * ##  [Definición de actores](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Definici%C3%B3n-de-actores)
  > > * ##  [Casos de usos del Sistema](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Casos-de-uso-del-sistema)
- > * ##  Requisitos no funcionales
+ > * ##  [Requisitos no funcionales](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Requisitos-no-funcionales)
 * ##  [Matriz de rastreabilidad objetivos/requisitos](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
 
 # Documento de Arquitectura 
