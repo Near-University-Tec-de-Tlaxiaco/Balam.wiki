@@ -1,1 +1,3 @@
-El proyecto de la dapp fue creado para mejorar la economia en el estado de Oaxaca a base de mejorar el turismo y dar a conocer su belleza al mundo, con el contrato inteligente y tecnología NEAR se podrá hacer posible
+El proyecto de la dapp fue creado para mejorar la economia en el estado de Oaxaca a base de mejorar el turismo y dar a conocer su belleza al mundo, con el contrato inteligente y tecnología NEAR se podrá hacer posible.
+En la elaboración de estas actividades  se vieron varias cosas ya que retomamos las actividades realizadas el semestre anterior, complementándolo
+con el diagrama de clases tomando eso para también realizar lo que es el Mockup del trabajo tomando en cuenta la web 3.0 teniendo eso enfocarnos en la elaboración del contrato inteligente, realizando pruebas de dicho contrato teniendo así los últimos resultados de la actividad desarrollando dichas pruebas en nuestro proyecto. Usando la técnica del daily scrum.
