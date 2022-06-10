@@ -25,4 +25,4 @@
 * ## [Diseño de mockup](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Dise%C3%B1o-de-mockup)
 * ## [Codificación de contrato](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Codificaci%C3%B3n-de-contrato)
 * ## [Pruebas](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Pruebas)
-* ## Conclusión
+* ## [Conclusión](https://github.com/Near-University-Tec-de-Tlaxiaco/Balam/wiki/Conclusi%C3%B3n)
