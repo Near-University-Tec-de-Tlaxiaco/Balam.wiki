@@ -1,4 +1,5 @@
-Este proyecto se enfoca en desarrollar una dapp con el propósito de incrementar el turismo en el estado de Oaxaca
+Este proyecto se enfoca en desarrollar una dapp con el propósito de incrementar el turismo en el estado de Oaxaca, dando a conocer lugares que los propios usuarios visitan y poder visualizar los lugares turísticos en la dapp.
+
 ![image](https://user-images.githubusercontent.com/80060944/147950766-3de11c76-cfb4-4106-9c78-2219bed9c398.png)
 
 *Ilustración 1 Objetivos*
